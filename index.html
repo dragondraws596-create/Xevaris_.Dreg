@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xevaris Dreg Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+
+<header>
+<div class="logo">
+<img src="images/b2929666-c7c4-4ecf-ac94-bfc4d9abe607.png" alt="">
+<h2>Xevaris_Dreg</h2>
+</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+
+</nav>
+
+<div class="socials">
+
+<a href="https://discord.gg/YOUR_SERVER_LINK" target="_blank" style="color: antiquewhite;">
+    <i class="fab fa-discord"></i>
+</a>
+
+<a href="https://x.com/DragonDraws2xu" target="_blank" style="color: antiquewhite;">
+    <i class="fab fa-twitter"></i>
+</a>
+
+<a href="mailto:dregloverlover@gmail.com" style="color: antiquewhite;">
+    <i class="fas fa-envelope"></i>
+</a>
+
+</div>
+
+<div class="menu-btn">
+<i class="fas fa-bars"></i>
+</div>
+</header>
+
+<!-- Hero -->
+
+<section id="home" class="hero">
+
+<div class="hero-content">
+<h1>Dragon Artist Portfolio</h1>
+
+<p>
+Fantasy Dragons • Character Design • Digital Art
+</p>
+
+<a href="#gallery" class="btn">
+View Gallery
+</a>
+</div>
+
+</section>
+
+<!-- About -->
+
+<section id="about" class="about">
+
+<div class="about-img">
+<img src="images/666b3aad-9183-41a4-b380-12864dac9a11.png" alt="">
+</div>
+
+<div class="about-text">
+
+<h2>About Me</h2>
+
+<p>
+Hello! I'm Xevaris Dreg, a fantasy artist passionate
+about dragons, mythical creatures, and cinematic
+digital illustrations.
+</p>
+
+<p>
+I specialize in character concepts, fantasy scenes,
+icon designs and custom dragon commissions.
+</p>
+
+
+
+</div>
+
+</section>
+
+<!-- Gallery -->
+
+<section id="gallery">
+
+<h2 class="section-title">
+Featured Artwork
+</h2>
+
+<div class="filters">
+
+
+</div>
+
+<div class="gallery">
+
+<img src="images/character13.jpg" alt="">
+<img src="images/IMG_8966.jpg.jpeg" alt="">
+<img src="images/RED DRAGON F.jpg (2).jpeg" alt="">
+<img src="images/WhatsApp Image 2026-05-01 at 2.16.51 PM.jpeg" alt="">
+<img src="images/WhatsApp Image 2026-05-23 at 6.50.52 PM.jpeg" alt="">
+<img src="images/WhatsApp Image 2026-05-27 at 9.02.04 AM.jpeg" alt="">
+<img src="images/WhatsApp Image 2026-06-08 at 6.48.37 PM (1).jpeg" alt="">
+<img src="images/WhatsApp Image 2026-06-19 at 3.21.16 PM.jpeg" alt="">
+<img src="images/9053df6c-5584-4469-9265-88a671c5e792.jfif" alt="">
+
+
+</div>
+
+</section>
+
+<section id="pricing">
+    <h2 class="section-title">Commission Prices</h2>
+
+    <img src="images/price sheet.jfif" class="price-sheet" alt="Price Sheet">
+</section>
+
+<!-- Modal -->
+
+<div class="modal">
+
+<span class="close">&times;</span>
+
+<img class="modal-img">
+
+</div>
+
+
+
+<footer>
+© 2025 Xevaris_Dreg - Dragon Artist
+</footer>
+
+<script src="script.js">
+
+    const menuBtn =
+document.querySelector(".menu-btn");
+
+const nav =
+document.querySelector("nav");
+
+menuBtn.onclick = () => {
+nav.classList.toggle("active");
+};
+
+// Gallery Modal
+
+const images =
+document.querySelectorAll(".gallery img");
+
+const modal =
+document.querySelector(".modal");
+
+const modalImg =
+document.querySelector(".modal-img");
+
+const closeBtn =
+document.querySelector(".close");
+
+images.forEach(img => {
+
+img.addEventListener("click", () => {
+
+modal.style.display = "flex";
+
+modalImg.src = img.src;
+
+});
+
+});
+
+closeBtn.onclick = () => {
+modal.style.display = "none";
+};
+
+modal.onclick = (e)=>{
+
+if(e.target === modal){
+modal.style.display="none";
+}
+
+};
+</script>
+
+</body>
+</html>
